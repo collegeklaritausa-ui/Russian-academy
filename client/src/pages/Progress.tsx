@@ -134,11 +134,9 @@ export default function Progress() {
       {/* CTA */}
       <div className="mt-12 text-center">
         <Link href="/curriculum">
-          <a>
-            <Button size="lg" className="bg-blue-600 hover:bg-blue-700">
-              {t.lessons.continueLesson}
-            </Button>
-          </a>
+          <Button size="lg" className="bg-blue-600 hover:bg-blue-700">
+            {t.lessons.continueLesson}
+          </Button>
         </Link>
       </div>
     </div>

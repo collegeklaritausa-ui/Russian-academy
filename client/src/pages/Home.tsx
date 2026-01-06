@@ -26,12 +26,10 @@ export default function Home() {
           <div className="flex flex-col md:flex-row gap-4 justify-center">
             {isAuthenticated ? (
               <Link href="/curriculum">
-                <a>
-                  <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
-                    <Play className="mr-2" size={20} />
-                    {t.lessons.startLesson}
-                  </Button>
-                </a>
+                <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
+                  <Play className="mr-2" size={20} />
+                  {t.lessons.startLesson}
+                </Button>
               </Link>
             ) : (
               <Button
@@ -44,12 +42,10 @@ export default function Home() {
               </Button>
             )}
             <Link href="/curriculum">
-              <a>
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-blue-700">
-                  <BookOpen className="mr-2" size={20} />
-                  {t.nav.curriculum}
-                </Button>
-              </a>
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-blue-700">
+                <BookOpen className="mr-2" size={20} />
+                {t.nav.curriculum}
+              </Button>
             </Link>
           </div>
         </div>
@@ -167,11 +163,9 @@ export default function Home() {
           </p>
           {isAuthenticated ? (
             <Link href="/curriculum">
-              <a>
-                <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
-                  {t.lessons.startLesson}
-                </Button>
-              </a>
+              <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
+                {t.lessons.startLesson}
+              </Button>
             </Link>
           ) : (
             <Button

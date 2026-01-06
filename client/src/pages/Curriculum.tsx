@@ -96,12 +96,10 @@ function CurriculumUnitCard({ unit }: { unit: any }) {
         ) : null}
 
         <Link href={`/lesson/${unitDetails?.lessons?.[0]?.id || unit.id}`}>
-          <a>
-            <Button className="w-full bg-blue-600 hover:bg-blue-700">
-              {t.lessons.startLesson}
-              <ChevronRight className="ml-2" size={18} />
-            </Button>
-          </a>
+          <Button className="w-full bg-blue-600 hover:bg-blue-700">
+            {t.lessons.startLesson}
+            <ChevronRight className="ml-2" size={18} />
+          </Button>
         </Link>
       </div>
     </div>
