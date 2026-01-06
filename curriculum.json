@@ -1,0 +1,827 @@
+{
+  "platform": {
+    "name": "Prize2Pride",
+    "tagline": "empowered by CodinCloud",
+    "description": "تعلم اللغة الروسية من الصفر - مستوى A1"
+  },
+  "curriculum": {
+    "units": [
+      {
+        "id": "unit_1",
+        "title_ar": "الوحدة الأولى: الأبجدية السيريلية",
+        "title_ru": "Кириллица",
+        "title_en": "Cyrillic Alphabet",
+        "description_ar": "تعلم أحرف اللغة الروسية وطريقة نطقها",
+        "order": 1,
+        "lessons": [
+          {
+            "id": "lesson_1_1",
+            "title_ar": "الحروف الأساسية (الجزء الأول)",
+            "title_ru": "Буквы (Часть 1)",
+            "order": 1,
+            "content": [
+              {
+                "letter": "А",
+                "transliteration": "A",
+                "pronunciation_ar": "مثل حرف آ في كلمة آمن",
+                "example_ru": "Аня",
+                "example_transliteration": "Anya",
+                "example_ar": "اسم روسي"
+              },
+              {
+                "letter": "Б",
+                "transliteration": "B",
+                "pronunciation_ar": "مثل حرف ب في كلمة بيت",
+                "example_ru": "Бабушка",
+                "example_transliteration": "Babushka",
+                "example_ar": "جدة"
+              },
+              {
+                "letter": "В",
+                "transliteration": "V",
+                "pronunciation_ar": "مثل حرف ف في كلمة فم",
+                "example_ru": "Вода",
+                "example_transliteration": "Voda",
+                "example_ar": "ماء"
+              },
+              {
+                "letter": "Г",
+                "transliteration": "G",
+                "pronunciation_ar": "مثل حرف غ في كلمة غار",
+                "example_ru": "Гора",
+                "example_transliteration": "Gora",
+                "example_ar": "جبل"
+              },
+              {
+                "letter": "Д",
+                "transliteration": "D",
+                "pronunciation_ar": "مثل حرف د في كلمة دار",
+                "example_ru": "Дом",
+                "example_transliteration": "Dom",
+                "example_ar": "بيت"
+              },
+              {
+                "letter": "Е",
+                "transliteration": "Ye",
+                "pronunciation_ar": "مثل حرف ي في كلمة يد",
+                "example_ru": "Ель",
+                "example_transliteration": "Yel",
+                "example_ar": "شجرة صنوبر"
+              },
+              {
+                "letter": "Ё",
+                "transliteration": "Yo",
+                "pronunciation_ar": "مثل يو في كلمة يوم",
+                "example_ru": "Ёлка",
+                "example_transliteration": "Yolka",
+                "example_ar": "شجرة عيد الميلاد"
+              },
+              {
+                "letter": "Ж",
+                "transliteration": "Zh",
+                "pronunciation_ar": "مثل ج في كلمة جميل",
+                "example_ru": "Жизнь",
+                "example_transliteration": "Zhizn",
+                "example_ar": "حياة"
+              }
+            ]
+          },
+          {
+            "id": "lesson_1_2",
+            "title_ar": "الحروف الأساسية (الجزء الثاني)",
+            "title_ru": "Буквы (Часть 2)",
+            "order": 2,
+            "content": [
+              {
+                "letter": "З",
+                "transliteration": "Z",
+                "pronunciation_ar": "مثل ز في كلمة زهر",
+                "example_ru": "Зима",
+                "example_transliteration": "Zima",
+                "example_ar": "شتاء"
+              },
+              {
+                "letter": "И",
+                "transliteration": "I",
+                "pronunciation_ar": "مثل ي في كلمة يد",
+                "example_ru": "Иван",
+                "example_transliteration": "Ivan",
+                "example_ar": "اسم روسي"
+              },
+              {
+                "letter": "Й",
+                "transliteration": "Y",
+                "pronunciation_ar": "مثل ي في كلمة يوم",
+                "example_ru": "Йогурт",
+                "example_transliteration": "Yogurt",
+                "example_ar": "زبادي"
+              },
+              {
+                "letter": "К",
+                "transliteration": "K",
+                "pronunciation_ar": "مثل ك في كلمة كتاب",
+                "example_ru": "Кот",
+                "example_transliteration": "Kot",
+                "example_ar": "قطة"
+              },
+              {
+                "letter": "Л",
+                "transliteration": "L",
+                "pronunciation_ar": "مثل ل في كلمة لسان",
+                "example_ru": "Луна",
+                "example_transliteration": "Luna",
+                "example_ar": "قمر"
+              },
+              {
+                "letter": "М",
+                "transliteration": "M",
+                "pronunciation_ar": "مثل م في كلمة ماء",
+                "example_ru": "Мама",
+                "example_transliteration": "Mama",
+                "example_ar": "أم"
+              },
+              {
+                "letter": "Н",
+                "transliteration": "N",
+                "pronunciation_ar": "مثل ن في كلمة نار",
+                "example_ru": "Ночь",
+                "example_transliteration": "Noch",
+                "example_ar": "ليل"
+              },
+              {
+                "letter": "О",
+                "transliteration": "O",
+                "pronunciation_ar": "مثل و في كلمة وردة",
+                "example_ru": "Окно",
+                "example_transliteration": "Okno",
+                "example_ar": "نافذة"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unit_2",
+        "title_ar": "الوحدة الثانية: التحيات والتعريف بالنفس",
+        "title_ru": "Приветствия и представление",
+        "title_en": "Greetings and Introductions",
+        "description_ar": "تعلم كيفية التحية والتعريف بنفسك باللغة الروسية",
+        "order": 2,
+        "lessons": [
+          {
+            "id": "lesson_2_1",
+            "title_ar": "التحيات الأساسية",
+            "title_ru": "Основные приветствия",
+            "order": 1,
+            "vocabulary": [
+              {
+                "russian": "Здравствуйте",
+                "transliteration": "Zdrastvuyte",
+                "arabic": "مرحبا (رسمي)",
+                "pronunciation_ar": "زدراستفويتي"
+              },
+              {
+                "russian": "Привет",
+                "transliteration": "Privet",
+                "arabic": "مرحبا (غير رسمي)",
+                "pronunciation_ar": "بريفيت"
+              },
+              {
+                "russian": "Доброе утро",
+                "transliteration": "Dobroye utro",
+                "arabic": "صباح الخير",
+                "pronunciation_ar": "دوبروي أوترو"
+              },
+              {
+                "russian": "Добрый день",
+                "transliteration": "Dobryy den",
+                "arabic": "مساء الخير",
+                "pronunciation_ar": "دوبري دين"
+              },
+              {
+                "russian": "Добрый вечер",
+                "transliteration": "Dobryy vecher",
+                "arabic": "مساء الخير",
+                "pronunciation_ar": "دوبري فيتشير"
+              },
+              {
+                "russian": "Спокойной ночи",
+                "transliteration": "Spokoynoy nochi",
+                "arabic": "تصبح على خير",
+                "pronunciation_ar": "سباكويني نوتشي"
+              },
+              {
+                "russian": "До свидания",
+                "transliteration": "Do svidaniya",
+                "arabic": "وداعا",
+                "pronunciation_ar": "دا سفيدانيا"
+              },
+              {
+                "russian": "Пока",
+                "transliteration": "Poka",
+                "arabic": "باي (غير رسمي)",
+                "pronunciation_ar": "باكا"
+              }
+            ]
+          },
+          {
+            "id": "lesson_2_2",
+            "title_ar": "التعريف بالنفس",
+            "title_ru": "Представление себя",
+            "order": 2,
+            "vocabulary": [
+              {
+                "russian": "Меня зовут...",
+                "transliteration": "Menya zovut...",
+                "arabic": "اسمي...",
+                "pronunciation_ar": "مينيا زافوت"
+              },
+              {
+                "russian": "Я из...",
+                "transliteration": "Ya iz...",
+                "arabic": "أنا من...",
+                "pronunciation_ar": "يا ايز"
+              },
+              {
+                "russian": "Рад познакомиться",
+                "transliteration": "Rad poznakomitsa",
+                "arabic": "يسعدني التعرف عليك",
+                "pronunciation_ar": "راد بازناكوميتسا"
+              },
+              {
+                "russian": "Как дела?",
+                "transliteration": "Kak dela?",
+                "arabic": "كيف حالك؟",
+                "pronunciation_ar": "كاك ديلا"
+              },
+              {
+                "russian": "Хорошо, спасибо",
+                "transliteration": "Khorosho, spasibo",
+                "arabic": "بخير، شكرا",
+                "pronunciation_ar": "خاروشو، سباسيبو"
+              },
+              {
+                "russian": "А вы?",
+                "transliteration": "A vy?",
+                "arabic": "وأنت؟",
+                "pronunciation_ar": "آ في"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unit_3",
+        "title_ar": "الوحدة الثالثة: الأرقام والعد",
+        "title_ru": "Числа и счёт",
+        "title_en": "Numbers and Counting",
+        "description_ar": "تعلم الأرقام من 0 إلى 100 والعد باللغة الروسية",
+        "order": 3,
+        "lessons": [
+          {
+            "id": "lesson_3_1",
+            "title_ar": "الأرقام من 0 إلى 20",
+            "title_ru": "Числа от 0 до 20",
+            "order": 1,
+            "vocabulary": [
+              {
+                "russian": "Ноль",
+                "transliteration": "Nol",
+                "arabic": "صفر",
+                "number": 0
+              },
+              {
+                "russian": "Один",
+                "transliteration": "Odin",
+                "arabic": "واحد",
+                "number": 1
+              },
+              {
+                "russian": "Два",
+                "transliteration": "Dva",
+                "arabic": "اثنان",
+                "number": 2
+              },
+              {
+                "russian": "Три",
+                "transliteration": "Tri",
+                "arabic": "ثلاثة",
+                "number": 3
+              },
+              {
+                "russian": "Четыре",
+                "transliteration": "Chetyre",
+                "arabic": "أربعة",
+                "number": 4
+              },
+              {
+                "russian": "Пять",
+                "transliteration": "Pyat",
+                "arabic": "خمسة",
+                "number": 5
+              },
+              {
+                "russian": "Шесть",
+                "transliteration": "Shest",
+                "arabic": "ستة",
+                "number": 6
+              },
+              {
+                "russian": "Семь",
+                "transliteration": "Sem",
+                "arabic": "سبعة",
+                "number": 7
+              },
+              {
+                "russian": "Восемь",
+                "transliteration": "Vosem",
+                "arabic": "ثمانية",
+                "number": 8
+              },
+              {
+                "russian": "Девять",
+                "transliteration": "Devyat",
+                "arabic": "تسعة",
+                "number": 9
+              },
+              {
+                "russian": "Десять",
+                "transliteration": "Desyat",
+                "arabic": "عشرة",
+                "number": 10
+              }
+            ]
+          },
+          {
+            "id": "lesson_3_2",
+            "title_ar": "الأرقام من 20 إلى 100",
+            "title_ru": "Числа от 20 до 100",
+            "order": 2,
+            "vocabulary": [
+              {
+                "russian": "Двадцать",
+                "transliteration": "Dvadtsat",
+                "arabic": "عشرون",
+                "number": 20
+              },
+              {
+                "russian": "Тридцать",
+                "transliteration": "Tridtsat",
+                "arabic": "ثلاثون",
+                "number": 30
+              },
+              {
+                "russian": "Сорок",
+                "transliteration": "Sorok",
+                "arabic": "أربعون",
+                "number": 40
+              },
+              {
+                "russian": "Пятьдесят",
+                "transliteration": "Pyatdesyat",
+                "arabic": "خمسون",
+                "number": 50
+              },
+              {
+                "russian": "Шестьдесят",
+                "transliteration": "Shestdesyat",
+                "arabic": "ستون",
+                "number": 60
+              },
+              {
+                "russian": "Семьдесят",
+                "transliteration": "Semdesyat",
+                "arabic": "سبعون",
+                "number": 70
+              },
+              {
+                "russian": "Восемьдесят",
+                "transliteration": "Vosemdesyat",
+                "arabic": "ثمانون",
+                "number": 80
+              },
+              {
+                "russian": "Девяносто",
+                "transliteration": "Devyanosto",
+                "arabic": "تسعون",
+                "number": 90
+              },
+              {
+                "russian": "Сто",
+                "transliteration": "Sto",
+                "arabic": "مائة",
+                "number": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unit_4",
+        "title_ar": "الوحدة الرابعة: التاريخ والوقت",
+        "title_ru": "Дата и время",
+        "title_en": "Date and Time",
+        "description_ar": "تعلم كيفية قول التاريخ والوقت باللغة الروسية",
+        "order": 4,
+        "lessons": [
+          {
+            "id": "lesson_4_1",
+            "title_ar": "أيام الأسبوع والأشهر",
+            "title_ru": "Дни недели и месяцы",
+            "order": 1,
+            "vocabulary": [
+              {
+                "russian": "Понедельник",
+                "transliteration": "Ponedelnik",
+                "arabic": "الاثنين",
+                "type": "day"
+              },
+              {
+                "russian": "Вторник",
+                "transliteration": "Vtornik",
+                "arabic": "الثلاثاء",
+                "type": "day"
+              },
+              {
+                "russian": "Среда",
+                "transliteration": "Sreda",
+                "arabic": "الأربعاء",
+                "type": "day"
+              },
+              {
+                "russian": "Четверг",
+                "transliteration": "Chetverg",
+                "arabic": "الخميس",
+                "type": "day"
+              },
+              {
+                "russian": "Пятница",
+                "transliteration": "Pyatnitsa",
+                "arabic": "الجمعة",
+                "type": "day"
+              },
+              {
+                "russian": "Суббота",
+                "transliteration": "Subbota",
+                "arabic": "السبت",
+                "type": "day"
+              },
+              {
+                "russian": "Воскресенье",
+                "transliteration": "Voskresenie",
+                "arabic": "الأحد",
+                "type": "day"
+              },
+              {
+                "russian": "Январь",
+                "transliteration": "Yanvar",
+                "arabic": "يناير",
+                "type": "month"
+              },
+              {
+                "russian": "Февраль",
+                "transliteration": "Fevral",
+                "arabic": "فبراير",
+                "type": "month"
+              },
+              {
+                "russian": "Март",
+                "transliteration": "Mart",
+                "arabic": "مارس",
+                "type": "month"
+              }
+            ]
+          },
+          {
+            "id": "lesson_4_2",
+            "title_ar": "الوقت والساعة",
+            "title_ru": "Время и часы",
+            "order": 2,
+            "vocabulary": [
+              {
+                "russian": "Который час?",
+                "transliteration": "Kotoroy chas?",
+                "arabic": "كم الساعة؟"
+              },
+              {
+                "russian": "Сейчас...",
+                "transliteration": "Seychas...",
+                "arabic": "الآن..."
+              },
+              {
+                "russian": "Час",
+                "transliteration": "Chas",
+                "arabic": "ساعة"
+              },
+              {
+                "russian": "Минута",
+                "transliteration": "Minuta",
+                "arabic": "دقيقة"
+              },
+              {
+                "russian": "Утро",
+                "transliteration": "Utro",
+                "arabic": "صباح"
+              },
+              {
+                "russian": "День",
+                "transliteration": "Den",
+                "arabic": "نهار"
+              },
+              {
+                "russian": "Вечер",
+                "transliteration": "Vecher",
+                "arabic": "مساء"
+              },
+              {
+                "russian": "Ночь",
+                "transliteration": "Noch",
+                "arabic": "ليل"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unit_5",
+        "title_ar": "الوحدة الخامسة: الحياة اليومية",
+        "title_ru": "Повседневная жизнь",
+        "title_en": "Daily Life Vocabulary",
+        "description_ar": "تعلم المفردات الأساسية للحياة اليومية",
+        "order": 5,
+        "lessons": [
+          {
+            "id": "lesson_5_1",
+            "title_ar": "الأسرة والمنزل",
+            "title_ru": "Семья и дом",
+            "order": 1,
+            "vocabulary": [
+              {
+                "russian": "Семья",
+                "transliteration": "Semya",
+                "arabic": "عائلة"
+              },
+              {
+                "russian": "Отец",
+                "transliteration": "Otets",
+                "arabic": "أب"
+              },
+              {
+                "russian": "Мать",
+                "transliteration": "Mat",
+                "arabic": "أم"
+              },
+              {
+                "russian": "Брат",
+                "transliteration": "Brat",
+                "arabic": "أخ"
+              },
+              {
+                "russian": "Сестра",
+                "transliteration": "Sestra",
+                "arabic": "أخت"
+              },
+              {
+                "russian": "Дом",
+                "transliteration": "Dom",
+                "arabic": "بيت"
+              },
+              {
+                "russian": "Комната",
+                "transliteration": "Komnata",
+                "arabic": "غرفة"
+              },
+              {
+                "russian": "Кухня",
+                "transliteration": "Kukhnya",
+                "arabic": "مطبخ"
+              },
+              {
+                "russian": "Спальня",
+                "transliteration": "Spalna",
+                "arabic": "غرفة نوم"
+              },
+              {
+                "russian": "Ванная",
+                "transliteration": "Vannaya",
+                "arabic": "حمام"
+              }
+            ]
+          },
+          {
+            "id": "lesson_5_2",
+            "title_ar": "الطعام والشراب",
+            "title_ru": "Еда и напитки",
+            "order": 2,
+            "vocabulary": [
+              {
+                "russian": "Еда",
+                "transliteration": "Yeda",
+                "arabic": "طعام"
+              },
+              {
+                "russian": "Хлеб",
+                "transliteration": "Khleb",
+                "arabic": "خبز"
+              },
+              {
+                "russian": "Молоко",
+                "transliteration": "Moloko",
+                "arabic": "حليب"
+              },
+              {
+                "russian": "Сыр",
+                "transliteration": "Syr",
+                "arabic": "جبن"
+              },
+              {
+                "russian": "Масло",
+                "transliteration": "Maslo",
+                "arabic": "زبدة"
+              },
+              {
+                "russian": "Яйцо",
+                "transliteration": "Yaytso",
+                "arabic": "بيضة"
+              },
+              {
+                "russian": "Рыба",
+                "transliteration": "Ryba",
+                "arabic": "سمك"
+              },
+              {
+                "russian": "Мясо",
+                "transliteration": "Myaso",
+                "arabic": "لحم"
+              },
+              {
+                "russian": "Овощи",
+                "transliteration": "Ovoshchi",
+                "arabic": "خضار"
+              },
+              {
+                "russian": "Фрукты",
+                "transliteration": "Frukty",
+                "arabic": "فواكه"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unit_6",
+        "title_ar": "الوحدة السادسة: القواعد الأساسية",
+        "title_ru": "Основная грамматика",
+        "title_en": "Basic Grammar",
+        "description_ar": "تعلم القواعد الأساسية للغة الروسية",
+        "order": 6,
+        "lessons": [
+          {
+            "id": "lesson_6_1",
+            "title_ar": "الجنس والأسماء",
+            "title_ru": "Род и существительные",
+            "order": 1,
+            "grammar_content": {
+              "topic": "Gender of Nouns",
+              "explanation_ar": "في اللغة الروسية، جميع الأسماء لها جنس: مذكر أو مؤنث أو محايد",
+              "rules": [
+                {
+                  "gender": "مذكر (Masculine)",
+                  "ending_ar": "ينتهي بحرف ساكن أو ь",
+                  "examples": [
+                    {
+                      "russian": "Стол",
+                      "transliteration": "Stol",
+                      "arabic": "طاولة"
+                    },
+                    {
+                      "russian": "Конь",
+                      "transliteration": "Kon",
+                      "arabic": "حصان"
+                    }
+                  ]
+                },
+                {
+                  "gender": "مؤنث (Feminine)",
+                  "ending_ar": "ينتهي بـ а، я، أو ь",
+                  "examples": [
+                    {
+                      "russian": "Книга",
+                      "transliteration": "Kniga",
+                      "arabic": "كتاب"
+                    },
+                    {
+                      "russian": "Дверь",
+                      "transliteration": "Dver",
+                      "arabic": "باب"
+                    }
+                  ]
+                },
+                {
+                  "gender": "محايد (Neuter)",
+                  "ending_ar": "ينتهي بـ о أو е",
+                  "examples": [
+                    {
+                      "russian": "Окно",
+                      "transliteration": "Okno",
+                      "arabic": "نافذة"
+                    },
+                    {
+                      "russian": "Море",
+                      "transliteration": "More",
+                      "arabic": "بحر"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "lesson_6_2",
+            "title_ar": "الأفعال البسيطة",
+            "title_ru": "Простые глаголы",
+            "order": 2,
+            "grammar_content": {
+              "topic": "Simple Verbs",
+              "explanation_ar": "الأفعال الأساسية في الزمن الحاضر",
+              "verbs": [
+                {
+                  "russian": "Быть",
+                  "transliteration": "Byt",
+                  "arabic": "يكون",
+                  "conjugation": [
+                    {
+                      "person": "أنا",
+                      "form": "Я есть",
+                      "transliteration": "Ya est"
+                    },
+                    {
+                      "person": "أنت",
+                      "form": "Ты есть",
+                      "transliteration": "Ty est"
+                    },
+                    {
+                      "person": "هو/هي",
+                      "form": "Он/Она есть",
+                      "transliteration": "On/Ona est"
+                    }
+                  ]
+                },
+                {
+                  "russian": "Иметь",
+                  "transliteration": "Imet",
+                  "arabic": "يملك",
+                  "conjugation": [
+                    {
+                      "person": "أنا",
+                      "form": "Я имею",
+                      "transliteration": "Ya imeyu"
+                    },
+                    {
+                      "person": "أنت",
+                      "form": "Ты имеешь",
+                      "transliteration": "Ty imeyesh"
+                    },
+                    {
+                      "person": "هو/هي",
+                      "form": "Он/Она имеет",
+                      "transliteration": "On/Ona imeet"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": {
+    "types": [
+      {
+        "id": "listen_repeat",
+        "name_ar": "استمع وكرر",
+        "name_ru": "Слушайте и повторяйте",
+        "description_ar": "استمع إلى النطق الصحيح وكرره"
+      },
+      {
+        "id": "reading_audio",
+        "name_ar": "اقرأ مع الصوت",
+        "name_ru": "Читайте с аудио",
+        "description_ar": "اقرأ النص مع الاستماع إلى الصوت"
+      },
+      {
+        "id": "matching",
+        "name_ar": "مطابقة",
+        "name_ru": "Соответствие",
+        "description_ar": "طابق الكلمات الروسية مع ترجماتها"
+      },
+      {
+        "id": "sentence_construction",
+        "name_ar": "بناء الجملة",
+        "name_ru": "Построение предложения",
+        "description_ar": "رتب الكلمات لتكوين جملة صحيحة"
+      }
+    ]
+  }
+}

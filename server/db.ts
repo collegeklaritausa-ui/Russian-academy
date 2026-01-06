@@ -1,6 +1,6 @@
-import { eq } from "drizzle-orm";
+import { eq, and } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/mysql2";
-import { InsertUser, users } from "../drizzle/schema";
+import { InsertUser, users, units, lessons, vocabulary, exercises, userProgress, exerciseResults } from "../drizzle/schema";
 import { ENV } from './_core/env';
 
 let _db: ReturnType<typeof drizzle> | null = null;
@@ -89,4 +89,111 @@ export async function getUserByOpenId(openId: string) {
   return result.length > 0 ? result[0] : undefined;
 }
 
-// TODO: add feature queries here as your schema grows.
+// Curriculum query helpers
+export async function getAllUnits() {
+  const db = await getDb();
+  if (!db) return [];
+  return await db.select().from(units).orderBy(units.orderNum);
+}
+
+export async function getUnitById(unitId: string) {
+  const db = await getDb();
+  if (!db) return null;
+  const result = await db.select().from(units).where(eq(units.unitId, unitId)).limit(1);
+  return result.length > 0 ? result[0] : null;
+}
+
+export async function getLessonsByUnit(unitId: string) {
+  const db = await getDb();
+  if (!db) return [];
+  return await db.select().from(lessons).where(eq(lessons.unitId, unitId)).orderBy(lessons.orderNum);
+}
+
+export async function getLessonById(lessonId: string) {
+  const db = await getDb();
+  if (!db) return null;
+  const result = await db.select().from(lessons).where(eq(lessons.lessonId, lessonId)).limit(1);
+  return result.length > 0 ? result[0] : null;
+}
+
+export async function getVocabularyByLesson(lessonId: string) {
+  const db = await getDb();
+  if (!db) return [];
+  return await db.select().from(vocabulary).where(eq(vocabulary.lessonId, lessonId)).orderBy(vocabulary.orderNum);
+}
+
+export async function getExercisesByLesson(lessonId: string) {
+  const db = await getDb();
+  if (!db) return [];
+  return await db.select().from(exercises).where(eq(exercises.lessonId, lessonId)).orderBy(exercises.orderNum);
+}
+
+export async function getExerciseById(exerciseId: string) {
+  const db = await getDb();
+  if (!db) return null;
+  const result = await db.select().from(exercises).where(eq(exercises.exerciseId, exerciseId)).limit(1);
+  return result.length > 0 ? result[0] : null;
+}
+
+// User progress helpers
+export async function getUserProgress(userId: number, lessonId: string) {
+  const db = await getDb();
+  if (!db) return null;
+  const result = await db.select().from(userProgress).where(
+    and(eq(userProgress.userId, userId), eq(userProgress.lessonId, lessonId))
+  ).limit(1);
+  return result.length > 0 ? result[0] : null;
+}
+
+export async function getUserAllProgress(userId: number) {
+  const db = await getDb();
+  if (!db) return [];
+  return await db.select().from(userProgress).where(eq(userProgress.userId, userId));
+}
+
+export async function updateUserProgress(userId: number, lessonId: string, progressPercentage: number, completed: boolean) {
+  const db = await getDb();
+  if (!db) return null;
+
+  const existing = await getUserProgress(userId, lessonId);
+  
+  if (existing) {
+    return await db.update(userProgress).set({
+      progressPercentage,
+      completed: completed ? 1 : 0,
+      completedAt: completed ? new Date() : null,
+      updatedAt: new Date(),
+    }).where(
+      and(eq(userProgress.userId, userId), eq(userProgress.lessonId, lessonId))
+    );
+  } else {
+    return await db.insert(userProgress).values({
+      userId,
+      lessonId,
+      progressPercentage,
+      completed: completed ? 1 : 0,
+      completedAt: completed ? new Date() : null,
+    });
+  }
+}
+
+// Exercise results helpers
+export async function saveExerciseResult(userId: number, exerciseId: string, score: number, totalPoints: number) {
+  const db = await getDb();
+  if (!db) return null;
+  
+  return await db.insert(exerciseResults).values({
+    userId,
+    exerciseId,
+    score,
+    totalPoints,
+  });
+}
+
+export async function getUserExerciseResults(userId: number, exerciseId: string) {
+  const db = await getDb();
+  if (!db) return [];
+  return await db.select().from(exerciseResults).where(
+    and(eq(exerciseResults.userId, userId), eq(exerciseResults.exerciseId, exerciseId))
+  );
+}
