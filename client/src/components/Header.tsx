@@ -37,6 +37,11 @@ export default function Header() {
                 العرض التقديمي
               </a>
             </Link>
+            <Link href="/flashcards">
+              <a className="text-gray-700 hover:text-blue-600 transition-colors font-medium">
+                بطاقات تعليمية
+              </a>
+            </Link>
             {isAuthenticated && (
               <Link href="/progress">
                 <a className="text-gray-700 hover:text-blue-600 transition-colors font-medium">
@@ -89,6 +94,11 @@ export default function Header() {
             <Link href="/presentation">
               <a className="text-gray-700 hover:text-blue-600 transition-colors font-medium">
                 العرض التقديمي
+              </a>
+            </Link>
+            <Link href="/flashcards">
+              <a className="text-gray-700 hover:text-blue-600 transition-colors font-medium">
+                بطاقات تعليمية
               </a>
             </Link>
             {isAuthenticated && (

@@ -9,6 +9,7 @@ import Curriculum from "./pages/Curriculum";
 import Lesson from "./pages/Lesson";
 import Progress from "./pages/Progress";
 import Presentation from "./pages/Presentation";
+import Flashcards from "./pages/Flashcards";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 
@@ -20,6 +21,7 @@ function Router() {
       <Route path={"/lesson/:lessonId"} component={Lesson} />
       <Route path={"/progress"} component={Progress} />
       <Route path={"/presentation"} component={Presentation} />
+      <Route path={"/flashcards"} component={Flashcards} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
